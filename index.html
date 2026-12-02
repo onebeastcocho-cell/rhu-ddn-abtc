@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>RHU Dupax del Norte — ABTC System</title>
+  <link rel="icon" type="image/png" href="./lgu-logo.png">
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #0f3620; }
+    iframe { width: 100%; height: 100%; border: none; display: block; }
+  </style>
+</head>
+<body>
+  <iframe id="abtcFrame" allow="camera; clipboard-write" allowfullscreen></iframe>
+  <script>
+    const GAS_URL = "https://script.google.com/macros/s/AKfycbz5T6JqYBBoEMtvJLo-byoQbRHXujTCVtx_TxE9akUyAI-m9KolrXKYoMj3EhXvdtwp/exec";
+    // Forward ?scan= and ?invCode= QR/barcode query parameters into the Apps Script Web App
+    document.getElementById("abtcFrame").src = GAS_URL + (window.location.search || "");
+  </script>
+</body>
+</html>
